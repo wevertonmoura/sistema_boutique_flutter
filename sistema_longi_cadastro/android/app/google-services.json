@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "353328722922",
+    "project_id": "sistema-longi-cadrastro",
+    "storage_bucket": "sistema-longi-cadrastro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353328722922:android:1f322bc63d17ec8d3d3893",
+        "android_client_info": {
+          "package_name": "com.example.sistema_longi_cadastro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBz2HlLrm4Fzh9cysk8JCqYlE0h7b1f2gg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
